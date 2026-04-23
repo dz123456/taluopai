@@ -1,0 +1,87 @@
+.user-banner {
+  background: rgba(60, 36, 21, 0.4);
+  border: 1px solid #8b7355;
+  border-radius: 12px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(5px);
+}
+
+.user-info {
+  flex: 1;
+}
+
+.user-greeting {
+  font-size: 15px;
+  color: #f5e6c8;
+  margin-bottom: 8px;
+  font-family: 'Georgia', serif;
+}
+
+.user-name {
+  color: #d4a574;
+  font-weight: bold;
+}
+
+.user-details {
+  font-size: 13px;
+  color: #a89070;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.zodiac-sign {
+  color: #d4a574;
+}
+
+.divider {
+  color: #6b5340;
+}
+
+.fortune-index {
+  font-weight: bold;
+}
+
+.lucky-direction {
+  color: #8b7355;
+}
+
+.settings-btn {
+  background: rgba(139, 115, 85, 0.3);
+  border: 1px solid #8b7355;
+  color: #d4a574;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.settings-btn:hover {
+  background: rgba(139, 115, 85, 0.5);
+  border-color: #d4a574;
+  transform: rotate(30deg);
+}
+
+@media (max-width: 480px) {
+  .user-banner {
+    padding: 12px 15px;
+  }
+
+  .user-greeting {
+    font-size: 14px;
+  }
+
+  .user-details {
+    font-size: 12px;
+  }
+}

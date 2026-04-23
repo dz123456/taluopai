@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg, #2c1810 0%, #1a0f0a 100%);
+  min-height: 100vh;
+  color: #d4a574;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 20px;
+  position: relative;
+}
+
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.app-header {
+  text-align: center;
+  padding: 30px 0;
+  border-bottom: 2px solid #8b7355;
+}
+
+.app-title {
+  font-size: 28px;
+  color: #f5e6c8;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin-bottom: 10px;
+  font-family: 'Georgia', serif;
+}
+
+.app-subtitle {
+  font-size: 14px;
+  color: #a89070;
+  font-style: italic;
+}
+
+.decorative-corner {
+  position: fixed;
+  width: 80px;
+  height: 80px;
+  border: 3px solid #d4a574;
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.corner-tl {
+  top: 10px;
+  left: 10px;
+  border-right: none;
+  border-bottom: none;
+}
+
+.corner-tr {
+  top: 10px;
+  right: 10px;
+  border-left: none;
+  border-bottom: none;
+}
+
+.corner-bl {
+  bottom: 10px;
+  left: 10px;
+  border-right: none;
+  border-top: none;
+}
+
+.corner-br {
+  bottom: 10px;
+  right: 10px;
+  border-left: none;
+  border-top: none;
+}
+
+.user-banner-section {
+  margin-bottom: 20px;
+}
+
+.share-section {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.share-button {
+  background: linear-gradient(135deg, #d4a574 0%, #a89070 100%);
+  color: #2c1810;
+  border: none;
+  padding: 12px 30px;
+  font-size: 14px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-family: 'Georgia', serif;
+  font-weight: bold;
+  transition: all 0.3s;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+.share-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+@media (max-width: 480px) {
+  .app-title {
+    font-size: 24px;
+  }
+  
+  .tarot-card {
+    width: 180px;
+    height: 310px;
+  }
+}

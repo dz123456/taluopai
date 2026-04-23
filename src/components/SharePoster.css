@@ -1,0 +1,167 @@
+.share-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.share-modal-content {
+  background: linear-gradient(135deg, #2c1810 0%, #1a0f0a 100%);
+  border-radius: 20px;
+  padding: 30px;
+  max-width: 450px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  border: 2px solid #d4a574;
+}
+
+.share-close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  color: #d4a574;
+  font-size: 30px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.share-title {
+  text-align: center;
+  color: #f5e6c8;
+  font-size: 20px;
+  margin-bottom: 25px;
+  font-family: 'Georgia', serif;
+}
+
+.share-poster {
+  background: linear-gradient(135deg, #f5e6c8 0%, #e8d5b5 100%);
+  border-radius: 15px;
+  padding: 25px;
+  border: 3px solid #8b7355;
+  color: #2c1810;
+}
+
+.poster-header {
+  text-align: center;
+  font-size: 16px;
+  color: #8b0000;
+  margin-bottom: 20px;
+  font-family: 'Georgia', serif;
+}
+
+.poster-card-display {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.poster-card-image {
+  font-size: 80px;
+  margin-bottom: 10px;
+}
+
+.poster-card-name {
+  font-size: 24px;
+  font-weight: bold;
+  color: #8b0000;
+  margin-bottom: 5px;
+}
+
+.poster-card-name-en {
+  font-size: 16px;
+  color: #3c2415;
+  margin-bottom: 10px;
+}
+
+.poster-position {
+  display: inline-block;
+  padding: 5px 15px;
+  border-radius: 15px;
+  font-size: 13px;
+  color: #f5e6c8;
+}
+
+.poster-position.upright {
+  background: #2d5016;
+}
+
+.poster-position.reversed {
+  background: #8b0000;
+}
+
+.poster-info {
+  border-top: 1px solid #8b7355;
+  padding-top: 15px;
+}
+
+.poster-element {
+  display: inline-block;
+  background: #3c2415;
+  color: #d4a574;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.poster-keywords {
+  font-size: 13px;
+  color: #8b0000;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.poster-meaning {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #2c1810;
+}
+
+.poster-footer {
+  margin-top: 20px;
+  text-align: center;
+  border-top: 1px solid #8b7355;
+  padding-top: 15px;
+}
+
+.poster-date {
+  font-size: 12px;
+  color: #8b7355;
+  margin-bottom: 8px;
+}
+
+.poster-quote {
+  font-size: 14px;
+  color: #8b0000;
+  font-style: italic;
+}
+
+.share-action-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #d4a574 0%, #a89070 100%);
+  color: #2c1810;
+  border: none;
+  padding: 15px;
+  font-size: 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 20px;
+  font-family: 'Georgia', serif;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.share-action-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
