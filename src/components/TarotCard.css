@@ -127,3 +127,66 @@
 .tarot-card.reversed .card-image {
   transform: rotate(180deg);
 }
+
+/* Small 尺寸 */
+.tarot-card.small {
+  width: 100px;
+  height: 160px;
+}
+
+.tarot-card.small .card-image {
+  font-size: 40px;
+  margin: 10px 0;
+}
+
+.tarot-card.small .card-name-en {
+  font-size: 10px;
+}
+
+.tarot-card.small .card-name-cn {
+  font-size: 13px;
+}
+
+.tarot-card.small .card-header {
+  font-size: 9px;
+  margin-bottom: 5px;
+}
+
+.tarot-card.small .reversed-indicator {
+  font-size: 9px;
+  padding: 2px 8px;
+}
+
+/* Tiny 尺寸 */
+.tarot-card.tiny {
+  width: 55px;
+  height: 80px;
+}
+
+.tarot-card.tiny .card-image {
+  font-size: 24px;
+  margin: 5px 0;
+}
+
+.tarot-card.tiny .card-name-tiny {
+  font-size: 8px;
+  color: #8b0000;
+  font-weight: bold;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.tarot-card.tiny .tarot-card-back,
+.tarot-card.tiny .tarot-card-face {
+  border-radius: 6px;
+}
+
+.tarot-card.tiny .card-back-pattern {
+  width: 45px;
+  height: 70px;
+  border-width: 1px;
+}
+
+.tarot-card.tiny .pattern-center {
+  font-size: 20px;
+}

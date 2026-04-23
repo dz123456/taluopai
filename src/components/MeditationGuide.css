@@ -1,0 +1,153 @@
+.meditation-guide {
+  background: rgba(60, 36, 21, 0.3);
+  border: 1px solid #8b7355;
+  border-radius: 15px;
+  padding: 30px 20px;
+  margin-top: 25px;
+  text-align: center;
+}
+
+.meditation-content {
+  padding: 20px 0;
+}
+
+.meditation-intro,
+.meditation-done {
+  padding: 30px 0;
+}
+
+.meditation-icon {
+  font-size: 60px;
+  margin-bottom: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.meditation-title {
+  font-size: 22px;
+  color: #f5e6c8;
+  margin-bottom: 15px;
+  font-family: 'Georgia', serif;
+}
+
+.meditation-desc {
+  font-size: 15px;
+  color: #a89070;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.meditation-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(212, 165, 116, 0.3);
+  border-top-color: #d4a574;
+  border-radius: 50%;
+  margin: 20px auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* 呼吸引导 */
+.meditation-breathing {
+  padding: 20px 0;
+}
+
+.breath-circle {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 3px solid #d4a574;
+  margin: 0 auto 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: all 0.5s;
+}
+
+.breath-circle.inhale {
+  animation: inhale 3s ease-in-out forwards;
+}
+
+.breath-circle.hold {
+  animation: hold 2s ease-in-out forwards;
+}
+
+.breath-circle.exhale {
+  animation: exhale 2s ease-in-out forwards;
+}
+
+@keyframes inhale {
+  0% { transform: scale(0.8); opacity: 0.5; }
+  100% { transform: scale(1.2); opacity: 1; }
+}
+
+@keyframes hold {
+  0%, 100% { transform: scale(1.2); opacity: 1; }
+}
+
+@keyframes exhale {
+  0% { transform: scale(1.2); opacity: 1; }
+  100% { transform: scale(0.8); opacity: 0.5; }
+}
+
+.breath-inner {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(212, 165, 116, 0.2) 0%, transparent 70%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.breath-emoji {
+  font-size: 50px;
+}
+
+.breath-text {
+  font-size: 22px;
+  color: #f5e6c8;
+  margin-bottom: 10px;
+  font-family: 'Georgia', serif;
+}
+
+.breath-count {
+  font-size: 14px;
+  color: #a89070;
+  margin-bottom: 15px;
+}
+
+.meditation-hint {
+  font-size: 13px;
+  color: #6b5340;
+  font-style: italic;
+}
+
+/* 继续按钮 */
+.meditation-continue-btn {
+  background: linear-gradient(135deg, #8b0000, #5c0000);
+  color: #f5e6c8;
+  border: 2px solid #d4a574;
+  padding: 15px 40px;
+  font-size: 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: 'Georgia', serif;
+  font-weight: bold;
+  transition: all 0.3s;
+  margin-top: 20px;
+}
+
+.meditation-continue-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}

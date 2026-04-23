@@ -1,0 +1,210 @@
+.divination-result {
+  background: rgba(60, 36, 21, 0.3);
+  border: 1px solid #8b7355;
+  border-radius: 15px;
+  padding: 25px;
+  margin-top: 25px;
+}
+
+.step-label {
+  text-align: center;
+  font-size: 12px;
+  color: #6b5340;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.step-title {
+  font-size: 18px;
+  color: #f5e6c8;
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: 'Georgia', serif;
+}
+
+/* 问题显示 */
+.result-question {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(139, 0, 0, 0.2);
+  border: 1px solid rgba(139, 0, 0, 0.5);
+  border-radius: 10px;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+}
+
+.question-icon {
+  font-size: 20px;
+}
+
+.question-text {
+  font-size: 14px;
+  color: #d4a574;
+  font-style: italic;
+}
+
+/* 牌阵展示 */
+.result-spread {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.result-card-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.result-position-label {
+  font-size: 12px;
+  color: #a89070;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* 解读卡片 */
+.result-interpretations {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.interpretation-card {
+  background: #f5e6c8;
+  color: #2c1810;
+  border-radius: 15px;
+  padding: 20px;
+  border: 3px solid #8b7355;
+}
+
+.interp-header {
+  margin-bottom: 15px;
+}
+
+.interp-title {
+  font-size: 18px;
+  color: #8b0000;
+  margin-bottom: 8px;
+  font-family: 'Georgia', serif;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.position-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: normal;
+}
+
+.position-badge.upright {
+  background: #2d5016;
+  color: #f5e6c8;
+}
+
+.position-badge.reversed {
+  background: #8b0000;
+  color: #f5e6c8;
+}
+
+.interp-position {
+  font-size: 12px;
+  color: #8b7355;
+}
+
+.interp-message {
+  background: rgba(139, 0, 0, 0.1);
+  border-left: 3px solid #8b0000;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #8b0000;
+  font-style: italic;
+  border-radius: 0 8px 8px 0;
+}
+
+.interp-keywords {
+  font-size: 13px;
+  color: #8b0000;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.interp-meaning {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #2c1810;
+  margin-bottom: 15px;
+}
+
+.interp-element {
+  display: inline-block;
+  background: #3c2415;
+  color: #d4a574;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+/* 操作按钮 */
+.result-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.result-btn {
+  flex: 1;
+  padding: 14px 20px;
+  border-radius: 12px;
+  font-size: 15px;
+  cursor: pointer;
+  border: none;
+  font-family: 'Georgia', serif;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.result-btn.primary {
+  background: linear-gradient(135deg, #d4a574, #a89070);
+  color: #2c1810;
+}
+
+.result-btn.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(212, 165, 116, 0.4);
+}
+
+.result-btn.secondary {
+  background: rgba(139, 115, 85, 0.3);
+  color: #d4a574;
+  border: 1px solid #8b7355;
+}
+
+.result-btn.secondary:hover {
+  background: rgba(139, 115, 85, 0.5);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 480px) {
+  .result-spread {
+    gap: 10px;
+  }
+
+  .interp-title {
+    font-size: 16px;
+  }
+
+  .result-actions {
+    flex-direction: column;
+  }
+}
